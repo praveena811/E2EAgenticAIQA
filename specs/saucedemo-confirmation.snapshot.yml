@@ -1,0 +1,29 @@
+- generic [ref=e263] [box=0,0,1265,720]:
+  - generic [ref=e264] [box=0,0,1265,611]:
+    - banner [ref=e265] [box=0,0,1265,113]:
+      - generic [ref=e266] [box=0,0,1265,57]:
+        - generic [ref=e267] [box=20,20,20,20]:
+          - button "Open Menu" [ref=e268] [cursor=pointer] [box=20,20,20,20]
+          - img "Open Menu" [ref=e269] [box=20,20,20,20]
+        - generic [ref=e270] [box=0,0,1265,56]: Swag Labs
+        - button "Cart, empty" [ref=e273] [box=1205,10,40,40]
+      - generic [ref=e274] [box=0,57,1265,56]: "Checkout: Complete!"
+    - main [ref=e276] [box=0,113,1265,497]:
+      - img "Pony Express" [ref=e277] [box=596,173,72,72]
+      - heading "Thank you for your order!" [level=2] [ref=e278] [box=452,295,360,32]
+      - generic [ref=e279] [box=407,347,450,40]: Your order has been dispatched, and will arrive just as fast as the pony can get there!
+      - generic [ref=e280] [box=465,457,335,53]:
+        - button "Back Home" [ref=e281] [cursor=pointer] [box=465,457,160,53]
+        - button "Generate PDF order" [ref=e282] [cursor=pointer] [box=640,457,160,53]
+  - contentinfo [ref=e283] [box=0,611,1265,140]:
+    - list [ref=e284] [box=10,645,190,30]:
+      - listitem [ref=e285] [box=50,645,30,30]:
+        - link "X" [ref=e286] [cursor=pointer] [box=50,645,30,30]:
+          - /url: https://x.com/saucelabs
+      - listitem [ref=e287] [box=100,645,30,30]:
+        - link "Facebook" [ref=e288] [cursor=pointer] [box=100,645,30,30]:
+          - /url: https://www.facebook.com/saucelabs
+      - listitem [ref=e289] [box=150,645,30,30]:
+        - link "LinkedIn" [ref=e290] [cursor=pointer] [box=150,645,30,30]:
+          - /url: https://www.linkedin.com/company/sauce-labs/
+    - generic [ref=e291] [box=50,691,470,20]: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy

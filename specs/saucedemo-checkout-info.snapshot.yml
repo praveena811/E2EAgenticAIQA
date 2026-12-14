@@ -1,0 +1,32 @@
+- generic [ref=e167] [box=0,0,1265,720]:
+  - generic [ref=e168] [box=0,0,1265,709]:
+    - banner [ref=e169] [box=0,0,1265,113]:
+      - generic [ref=e170] [box=0,0,1265,57]:
+        - generic [ref=e171] [box=20,20,20,20]:
+          - button "Open Menu" [ref=e172] [cursor=pointer] [box=20,20,20,20]
+          - img "Open Menu" [ref=e173] [box=20,20,20,20]
+        - generic [ref=e174] [box=0,0,1265,56]: Swag Labs
+        - button "Cart, 1 items" [ref=e177] [box=1205,10,40,40]:
+          - generic [ref=e178] [box=1225,10,20,20]: "1"
+      - generic [ref=e179] [box=0,57,1265,56]: "Checkout: Your Information"
+    - main [ref=e181] [box=0,113,1265,566]:
+      - form "Checkout information" [ref=e183] [box=15,213,1235,466]:
+        - generic [ref=e184] [box=402,213,461,244]:
+          - textbox "First Name" [ref=e186] [box=442,254,380,39]
+          - textbox "Last Name" [ref=e188] [box=442,308,380,39]
+          - textbox "Zip/Postal Code" [ref=e190] [box=442,363,380,39]
+        - generic [ref=e192] [box=15,558,1235,121]:
+          - button "Cancel" [ref=e193] [cursor=pointer] [box=15,598,220,41]
+          - button "Continue" [ref=e194] [cursor=pointer] [box=1030,598,220,41]
+  - contentinfo [ref=e195] [box=0,709,1265,140]:
+    - list [ref=e196] [box=10,743,190,30]:
+      - listitem [ref=e197] [box=50,743,30,30]:
+        - link "X" [ref=e198] [cursor=pointer] [box=50,743,30,30]:
+          - /url: https://x.com/saucelabs
+      - listitem [ref=e199] [box=100,743,30,30]:
+        - link "Facebook" [ref=e200] [cursor=pointer] [box=100,743,30,30]:
+          - /url: https://www.facebook.com/saucelabs
+      - listitem [ref=e201] [box=150,743,30,30]:
+        - link "LinkedIn" [ref=e202] [cursor=pointer] [box=150,743,30,30]:
+          - /url: https://www.linkedin.com/company/sauce-labs/
+    - generic [ref=e203] [box=50,789,470,20]: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy

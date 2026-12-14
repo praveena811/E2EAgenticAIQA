@@ -1,0 +1,40 @@
+- generic [ref=e127] [box=0,0,1280,720]:
+  - generic [ref=e128] [box=0,0,1280,544]:
+    - banner [ref=e129] [box=0,0,1280,113]:
+      - generic [ref=e130] [box=0,0,1280,57]:
+        - generic [ref=e131] [box=20,20,20,20]:
+          - button "Open Menu" [ref=e132] [cursor=pointer] [box=20,20,20,20]
+          - img "Open Menu" [ref=e133] [box=20,20,20,20]
+        - generic [ref=e134] [box=0,0,1280,56]: Swag Labs
+        - button "Cart, 1 items" [ref=e137] [box=1220,10,40,40]:
+          - generic [ref=e138] [box=1240,10,20,20]: "1"
+      - generic [ref=e139] [box=0,57,1280,56]: Your Cart
+    - main [ref=e141] [box=0,113,1280,430]:
+      - generic [ref=e142] [box=15,113,1250,370]:
+        - generic [ref=e143] [box=15,113,1250,237]:
+          - generic [ref=e144] [box=15,113,80,64]: QTY
+          - generic [ref=e145] [box=95,135,87,20]: Description
+          - generic [ref=e146] [box=15,177,1250,173]:
+            - generic [ref=e147] [box=36,198,44,36]: "1"
+            - generic [ref=e148] [box=80,198,1165,132]:
+              - button "View details for Sauce Labs Backpack" [ref=e149] [cursor=pointer] [box=90,198,1155,20]:
+                - generic [ref=e150] [box=90,198,1155,20]: Sauce Labs Backpack
+              - generic [ref=e151] [box=90,228,866,40]: carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.
+              - generic [ref=e152] [box=90,288,1155,42]:
+                - generic [ref=e153] [box=90,288,72,42]: $29.99
+                - button "Remove" [ref=e154] [cursor=pointer] [box=1084,296,160,33]
+        - generic [ref=e155] [box=15,370,1250,113]:
+          - button "Continue Shopping" [ref=e156] [cursor=pointer] [box=15,410,220,33]
+          - button "Checkout" [ref=e157] [cursor=pointer] [box=1045,410,220,33]
+  - contentinfo [ref=e158] [box=0,580,1280,140]:
+    - list [ref=e159] [box=10,614,190,30]:
+      - listitem [ref=e160] [box=50,614,30,30]:
+        - link "X" [ref=e161] [cursor=pointer] [box=50,614,30,30]:
+          - /url: https://x.com/saucelabs
+      - listitem [ref=e162] [box=100,614,30,30]:
+        - link "Facebook" [ref=e163] [cursor=pointer] [box=100,614,30,30]:
+          - /url: https://www.facebook.com/saucelabs
+      - listitem [ref=e164] [box=150,614,30,30]:
+        - link "LinkedIn" [ref=e165] [cursor=pointer] [box=150,614,30,30]:
+          - /url: https://www.linkedin.com/company/sauce-labs/
+    - generic [ref=e166] [box=50,660,470,20]: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy

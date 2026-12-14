@@ -1,0 +1,14 @@
+- generic [ref=e3] [box=0,0,1280,720]:
+  - generic [ref=e4] [box=0,0,1280,108]: Swag Labs
+  - main [ref=e5] [box=0,108,1280,542]:
+    - form "Login" [ref=e9] [box=494,154,292,212]:
+      - textbox "Username" [ref=e11] [box=494,154,292,39]
+      - textbox "Password" [ref=e13] [box=494,208,292,39]
+      - button "Login" [ref=e15] [cursor=pointer] [box=494,302,292,49]
+    - generic [ref=e17] [box=219,397,841,253]:
+      - generic [ref=e18] [box=250,412,390,207]:
+        - heading "Accepted usernames are:" [level=4] [ref=e19] [box=250,434,390,20]
+        - text: standard_userlocked_out_userproblem_userperformance_glitch_usererror_uservisual_user
+      - generic [ref=e20] [box=640,412,390,207]:
+        - heading "Password for all users:" [level=4] [ref=e21] [box=640,434,390,20]
+        - text: secret_sauce

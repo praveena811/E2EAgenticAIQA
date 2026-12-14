@@ -1,0 +1,47 @@
+- generic [ref=e215] [box=0,0,1265,720]:
+  - generic [ref=e216] [box=0,0,1265,814]:
+    - banner [ref=e217] [box=0,0,1265,113]:
+      - generic [ref=e218] [box=0,0,1265,57]:
+        - generic [ref=e219] [box=20,20,20,20]:
+          - button "Open Menu" [ref=e220] [cursor=pointer] [box=20,20,20,20]
+          - img "Open Menu" [ref=e221] [box=20,20,20,20]
+        - generic [ref=e222] [box=0,0,1265,56]: Swag Labs
+        - button "Cart, 1 items" [ref=e225] [box=1205,10,40,40]:
+          - generic [ref=e226] [box=1225,10,20,20]: "1"
+      - generic [ref=e227] [box=0,57,1265,56]: "Checkout: Overview"
+    - main [ref=e229] [box=0,113,1265,700]:
+      - generic [ref=e230] [box=15,113,1235,640]:
+        - generic [ref=e231] [box=15,113,1235,237]:
+          - generic [ref=e232] [box=15,113,80,64]: QTY
+          - generic [ref=e233] [box=95,135,87,20]: Description
+          - generic [ref=e234] [box=15,177,1235,173]:
+            - generic [ref=e235] [box=36,198,44,36]: "1"
+            - generic [ref=e236] [box=80,198,1149,132]:
+              - button "View details for Sauce Labs Backpack" [ref=e237] [cursor=pointer] [box=90,198,1139,20]:
+                - generic [ref=e238] [box=90,198,1139,20]: Sauce Labs Backpack
+              - generic [ref=e239] [box=90,228,855,40]: carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.
+              - generic [ref=e240] [box=90,288,1139,42]: $29.99
+        - generic [ref=e242] [box=15,370,1235,383]:
+          - generic [ref=e243] [box=15,370,1235,44]: "Payment Information:"
+          - generic [ref=e244] [box=15,414,1235,25]: "SauceCard #31337"
+          - generic [ref=e245] [box=15,439,1235,44]: "Shipping Information:"
+          - generic [ref=e246] [box=15,483,1235,25]: Free Pony Express Delivery!
+          - generic [ref=e247] [box=15,508,1235,44]: Price Total
+          - generic [ref=e248] [box=15,552,1235,20]: "Item total: $29.99"
+          - generic [ref=e249] [box=15,572,1235,20]: "Tax: $2.40"
+          - generic [ref=e250] [box=15,592,1235,40]: "Total: $32.39"
+          - generic [ref=e251] [box=15,640,1235,113]:
+            - button "Cancel" [ref=e252] [cursor=pointer] [box=15,680,220,33]
+            - button "Finish" [ref=e253] [cursor=pointer] [box=1030,680,220,33]
+  - contentinfo [ref=e254] [box=0,814,1265,140]:
+    - list [ref=e255] [box=10,848,190,30]:
+      - listitem [ref=e256] [box=50,848,30,30]:
+        - link "X" [ref=e257] [cursor=pointer] [box=50,848,30,30]:
+          - /url: https://x.com/saucelabs
+      - listitem [ref=e258] [box=100,848,30,30]:
+        - link "Facebook" [ref=e259] [cursor=pointer] [box=100,848,30,30]:
+          - /url: https://www.facebook.com/saucelabs
+      - listitem [ref=e260] [box=150,848,30,30]:
+        - link "LinkedIn" [ref=e261] [cursor=pointer] [box=150,848,30,30]:
+          - /url: https://www.linkedin.com/company/sauce-labs/
+    - generic [ref=e262] [box=50,894,470,20]: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy
